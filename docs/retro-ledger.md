@@ -25,3 +25,4 @@
 | 2026-11-26 | work run | align asks what someone will see with its options and a recommendation, replacing the asked-open rule | next align: no operator turn asks for options or a recommendation |
 | 2026-11-26 | work run | shepherd §7 posts a spec change on the ticket as a comment `/align` can settle, and the escalation links it | next shepherd spec change: no operator turn asking what the escalation means or where to re-align from |
 | 2026-11-26 | work run | workspace docs say how a Verify run mints its own admin login token (outside this repo) | next Verify needing an admin login runs logged in, with no operator turn granting the token |
+| 2026-12-02 | work run | align red-team brief passes the ask's Goal and asks what the plan misses as well as what to drop; verdict `shrink` becomes `reshape` | next 10 red-team runs: at least one go or one reshape that adds scope, and no more than two operator turns rejecting a shrink |
