@@ -29,7 +29,7 @@ Two shapes belong to this skill, and everywhere it writes them they take the sam
 
 - **escalation** — `decision | action | information`, one line, one link. The level says how soon the
   operator needs to look: **decision** for a choice only they can make, **action** for a yes before
-  something outward happens, **information** when nothing is asked. The session is its sink.
+  something outward happens, **information** when nothing is asked.
 - **finding tag** — `alignment | crucible | style`, one per finding that needed code, recorded in this
   run's one comment on the ticket. It splits the measure by the stage that should have caught the finding.
 
@@ -116,17 +116,18 @@ yes.
 ### 7. Escalate a spec change
 
 A finding that changes what the spec promises — a behaviour it never named, a decision it settled the
-other way, scope it excludes — is neither fixed nor answered here. It goes to the operator as a decision
-escalation, one line and one link, and the run keeps to the threads it can still close while that answer
-is owed.
+other way, scope it excludes — is not fixed here. It goes on the ticket as a comment
+`/align` can settle, with options and a recommendation, and its escalation links it, asked with
+the run's other decisions in one [grilling](../grilling/SKILL.md) round. Answers go into the spec's
+Decisions, and the run keeps to threads it can still close.
 
-**Done when** the escalation is in session and no fix has touched the spec.
+**Done when** the comment is on the ticket and no fix has touched the spec.
 
 ### 8. The stop rule
 
-The run is done when a round closes with every thread fixed or answered, whatever the score. The operator is then asked before any colleague review request — one action escalation that gives the score as it stands. Nothing is requested until they answer, and a repository that requests code owners when a pull request goes ready does so on its own; asking for anyone else waits on the operator.
+The run is done when a round closes with every thread fixed or answered, whatever the score. The operator is then asked before any colleague review request — one action escalation that gives the score as it stands. A repository that requests code owners when a pull request goes ready does so on its own; asking for anyone else waits on the operator.
 
-No re-review is asked for to lift a score when no thread is open: the bot gives its top score to pull requests colleagues go on to block, so the score proves nothing a settled thread doesn't. Two re-reviews are the cap; threads still open after them go to the operator as a decision escalation and the run stops.
+No re-review is asked for to lift a score when no thread is open: the bot gives its top score to pull requests colleagues go on to block, so the score proves nothing a settled thread doesn't. Two re-reviews are the cap for each review that sent fixes, the bot's or a colleague's; threads still open after them go to the operator as a decision escalation and the run stops.
 
 The finished pull request is the operator's to merge; this run never merges it.
 
@@ -142,4 +143,3 @@ The finished pull request is the operator's to merge; this run never merges it.
 
 - `/build` — the stage before this one; its hand-back names the pull request to start this run on.
 - `/crucible` — the only gate each fix passes.
-- `/align` — where a spec change goes once the operator has answered the escalation.
