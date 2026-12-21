@@ -21,7 +21,7 @@ Findings are about correctness, the spec and the user's written rules, not taste
 5. **Consumers.** For each changed export, type, field, default or behaviour, grep its callers and the prose that describes it. Do the same in each sibling repo the spec names that is checked out beside this one. A site the change broke is a finding. A new caller or writer that skips a check its siblings apply is a finding. A named sibling that isn't checked out is a note: `consumers: <repo> not checked`.
 6. **Claims.**
    - Read each sentence of the pull request body or commit subject that says what the change does against the whole diff. One the diff doesn't bear out is a finding.
-   - A hunk that leans on a production fact the spec marks `unchecked`, or doesn't carry at all, is a finding too: settle it read-only and quote the answer, or name the read when nothing read-only reaches it.
+   - A hunk that leans on a production fact the spec marks `unchecked` or doesn't carry, a new query's plan on a production table among them, is a finding: settle it read-only and quote the answer, or name the read when nothing reaches it.
 7. **Mutate, only when it pays.** Run it when a `fix:` commit in the range adds no test, or when the diff adds tests whose worth is in doubt. Follow [references/mutation.md](references/mutation.md), in a throwaway worktree, on the changed lines only. A mutant that no test kills, on a line a fix changed, is a finding: the fix is untested. Otherwise record `mutation: skipped — <why>`.
 8. **Suppress** anything the spec's Out of scope or Decisions already settles, or that the caller's threads have settled, and cite it.
 9. **Return**, using the format below.
