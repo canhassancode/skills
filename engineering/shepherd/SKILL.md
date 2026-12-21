@@ -117,8 +117,8 @@ yes.
 
 A finding that changes what the spec promises — a behaviour it never named, a decision it settled the
 other way, scope it excludes — is not fixed here. It goes on the ticket as a comment
-`/align` can settle, with options and a recommendation, and its escalation links it, asked with
-the run's other decisions in one [grilling](../grilling/SKILL.md) round. Answers go into the spec's
+`/align` can settle, with options, a recommendation and whether merge waits on it; the escalation
+links it and asks with the run's other decisions in one [grilling](../grilling/SKILL.md) round. Answers go into the spec's
 Decisions, and the run keeps to threads it can still close.
 
 **Done when** the comment is on the ticket and no fix has touched the spec.
